@@ -1,0 +1,53 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Aarav Sharma",
+      "email": "aarav@gmail.com",
+      "password": "1234",
+      "age": 24
+    },
+    {
+      "id": 2,
+      "name": "Riya Patel",
+      "email": "riya@gmail.com",
+      "password": "5678",
+      "age": 15
+    },
+    {
+      "id": 3,
+      "name": "Kunal Mehta",
+      "email": "kunal.mehta@gmail.com",
+      "password": "Kunal@789",
+      "age": 17
+    },
+    {
+      "id": 4,
+      "name": "Neha Verma",
+      "email": "neha.verma@gmail.com",
+      "password": "Neha@321",
+      "age": 25
+    },
+    {
+      "id": 5,
+      "name": "Rohit Singh",
+      "email": "rohit.singh@gmail.com",
+      "password": "Rohit@654",
+      "age": 29
+    },
+    {
+      "id": "bd14",
+      "name": "Himangini",
+      "email": "hs@gmail.com",
+      "password": "12345",
+      "age": "25"
+    },
+    {
+      "id": "bede",
+      "name": "Aditi sharma",
+      "email": "adi@gmail.com",
+      "password": "123vjhv",
+      "age": "27"
+    }
+  ]
+}
